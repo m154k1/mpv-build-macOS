@@ -72,16 +72,3 @@ mkdir /opt/local/stow
   The bundle will be placed in `mpv.tar.gz`.
 
 :arrow_right: Add `/opt/local/bin` (or `$PREFIX/bin`) to your `$PATH`.
-
-### Environment variables
-
-- `MVK_CONFIG_LOG_LEVEL=<value>` - sets MoltenVK log level:
-
-  - `0` - disabled
-  - `1` - error
-  - `2` - warning
-  - `3` - verbose
-
-- `MTL_HUD_ENABLED=1` - enables the [Metal Performance HUD].
-
-[Metal Performance HUD]: https://developer.apple.com/documentation/xcode/monitoring-your-metal-apps-graphics-performance

@@ -14,7 +14,7 @@ cd "$(dirname "$0")"
 ./build-curl
 ./build-vulkan
 ./build-spirv-tools
-./build-moltenvk
+./build-mesa
 ./build-shaderc
 ./build-lcms2
 ./build-libplacebo

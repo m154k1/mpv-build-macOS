@@ -90,6 +90,7 @@ fetch_libbluray() {
 
 fetch_libdvdnav() {
   local url="https://code.videolan.org/videolan/libdvdnav.git"
+  rm -rf src/libdvdnav
   git -C src clone --depth 1 "${url}"
 }
 
@@ -164,12 +165,6 @@ fetch_mesa() {
   rm -rf src/mesa
   git -C src clone --depth 1 "${url}"
   pip3 install --no-cache-dir -U mako packaging pyyaml
-}
-
-fetch_moltenvk() {
-  local url="https://github.com/KhronosGroup/MoltenVK.git"
-  rm -rf src/MoltenVK
-  git -C src clone --depth 1 "${url}"
 }
 
 fetch_mpv() {
@@ -302,7 +297,7 @@ if [[ "$*" == "all" ]]; then
   fetch_libwebp
   fetch_luajit
   fetch_lz4
-  fetch_moltenvk
+  fetch_mesa
   fetch_mpv
   fetch_nghttp2
   fetch_nghttp3
@@ -395,9 +390,6 @@ else
         ;;
       "mesa")
         fetch_mesa
-        ;;
-      "moltenvk")
-        fetch_moltenvk
         ;;
       "mpv")
         fetch_mpv

@@ -3,9 +3,6 @@
 # Mesa
 # https://gitlab.freedesktop.org/mesa/mesa.git
 #
-# Homebrew dependencies:
-# libclc spirv-llvm-translator
-#
 cd "$(dirname "$0")"
 set -a; . .env; set +a
 
